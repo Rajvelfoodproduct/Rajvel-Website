@@ -10,6 +10,11 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "chore(deps)"
+    ignore:
+      # eslint-config-next@16 / typescript-eslint@8 does not support TypeScript 7.x yet
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
     groups:
       dev-dependencies:
         dependency-type: development
